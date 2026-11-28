@@ -1,0 +1,83 @@
+PRIMER
+Qsec2
+	- L’avatnage physiologique d’un profil de force elevé se maintient t il d’une manière idetnique lors d’une course ne montée (+10%) et en descente (-10%) à des intensités différentes ? 
+	- 
+	Diff exc/conc
+		- Walsh et al., 2001 : Eccentric exercise (EE) is known to be associated with delayed onset muscle soreness (DOMS) and impaired muscle function such as reduced maximal force (11,28) and low-frequency fatigue (4).
+		Biomechanical adaptations
+			- The effects of foot strike pattern on muscle activity during DR was investigated, and the results revealed the association of anterior (forefoot) strike patterns with higher gastrocnemius lateralis activity and lower tibialis anterior and vastus lateralis activity (Giandolini et al., 2017). This finding indicated that the manner by which runners managed impact and energy dissipation during DR influenced the patterns of muscle recruitment.
+		Ecc = Descente and Conc=montée
+			- Lu et al. 2025 : Uphill running requires great propulsion and energy expenditure, which results in increased oxygen consumption and burden. By contrast, downhill running relies heavily on eccentric muscle contractions, which show an association with great fatigue and a high risk of injury.
+			- ![](.data/md-images/1eced7ba-55b1-4d6d-a3b5-33cf4914246c.png#$width=35p$)
+			- 
+			- ![](.data/md-images/858374d3-bfe7-4bb8-9ad6-dfa3f7fb8060.png#$width=55p$)
+			- 
+			- 
+		Emg
+			- Grabiner et Owings (2002) : The EMG of the eccentric contractions was signifi- cantly smaller than that of the concentric contractions. However, the rate of change of knee extension moment generally did not differ between the two conditions. This was found for both the monoarticular and multiarticular knee extensor muscles. The results suggest that initial differences between the EMG of maximum voluntary concentric and eccentric knee extensor contractions are selected a priori and support the contention that the central nervous system distinguishes between maximum eccentric and concentric contractions. The emergence of differences in activation prior to muscle length changes suggests supraspinal influences.
+			- 
+			-  
+			- Garner et al. 20008 : A wealth of literature exists indicating that EMG amplitude during concentric contractions is greater than that of eccentric contractions of the same magnitude. 
+			- 
+			- Lu et al. 2025 : During UR, a general increase was observed in the activity of the main lower-limb muscles involved in propulsion, such as the gastrocnemius, soleus, vastus lateralis, rectus femoris, gluteus maximus and hamstrings, compared with LR (Swanson and Caldwell, 2000; Vernillo et al., 2020b). Higher-average EMG amplitudes in the gastrocnemius, soleus, rectus femoris, vastus lateralis and gluteus maximus during the stance phase of high-speed incline running was reported (Swanson and Caldwell, 2000). 
+			- The effects of foot strike pattern on muscle activity during DR was investigated, and the results revealed the association of anterior (forefoot) strike patterns with higher gastrocnemius lateralis activity and lower tibialis anterior and vastus lateralis activity (Giandolini et al., 2017). This finding indicated that the manner by which runners managed impact and energy dissipation during DR influenced the patterns of muscle recruitment.
+			- 
+			- For grade-independent effect, elite trail runners, compared with their experienced counterparts, showed a lower cost of running despite similar biomechanics; this finding was potentially linked to differences in neuromuscular characteristics, such as the power–torque–velocity profile (Besson et al., 2023). They also exhibited higher theoretical maximal torque and maximal power in the force–velocity profile compared with elite road runners, which might have been related to the specific strength requirements of graded running or training adaptations (Sabater Pastor et al., 2023).
+			- 
+			- Engeler et al., 2025 : In discussing the findings of this study, it is evident that slope-induced changes in running biomechanics influence muscle activation patterns in both uphill and downhill running.
+		Force produite
+		Global oxygen consumption
+			- Garnier et al. 2019 : Oxygen uptake (˙VO2), heart rate (HR), energy cost (EC) and oxygen pulse are lower during downhill compared to level or uphill locomotion.
+			- Changes in cardiorespiratory parameters can also occur during downhill exercise of moderate duration. During a 15-min exercise performed at a constant speed of 8.5 km·h − 1, HR has been shown to increase or decrease during uphill or downhill locomotion, respectively, while ˙VO2 was found to decrease during exercise in the downhill condition only \[3\].
+		Muscle oxygenation
+			- Okamoto et al., 2006 : Muscle oxygenation (MO) levels during ECCcontraction were significantly higher at 10 s and 15 s after the onset of exercise while MO levels during CON contraction weresignificantly higher 60 s following the onset of exercise. A significant correlation was indicated between MO levels and EMGactivity during CON contraction (p < 0.05). These results reveal that oxygen supply-consumption balance in ECC and CONcontraction are different. Moreover, this suggests that muscle activity in CON contraction increases and the oxygen supply toactive muscle may exceed the oxygen consumption in active muscle 
+			- *(PDF) Differences of muscle oxygenation during eccentric and concentric contraction*. Available from: [https://www.researchgate.net/publication/286850414\_Differences\_of\_muscle\_oxygenation\_during\_eccentric\_and\_concentric\_contraction](https://www.researchgate.net/publication/286850414_Differences_of_muscle_oxygenation_during_eccentric_and_concentric_contraction) \[accessed Nov 25 2026\].
+			- 
+			- Walsh et al. 2001: evaluate the effects of eccentric exercise on muscle oxidative function
+			- The structural alterations (11), increased water content (10), or increased intramuscular pressure (9,10) observed in muscle after EE may restrict local blood flow and increase the diffusion distance of oxygen. The metabolic changes observed after EE could therefore be the consequence of an impaired oxygen transport and reduced oxygen availability. Near infrared spectroscopy (NIRS) can be used to measure the relative saturation of oxyhemoglobin (oxyHb) locally in muscle and has been used to provide information about oxygen. The previously observed increase in Pi/PCr ratio after EE (18,19,22,26) indicates a decreased muscle PCr concentration which presumably is linked to an increase in \[freeADP\] (assuming equilibrium of the creatine kinase reaction and unchanged values of pH, \[ATP\], and \[total creatine\]. Because \[freeADP\] and \[Pi\] are the major triggers of oxidative phosphorylation, there are theoretical reasons to believe that oxidative metabolism is altered after EE.
+			- 
+			- 
+			- 
+			- 
+	Qprincipale
+		- Quelle est la relation entre les capacités de froce max et les indicateurs d’effieicnce neuro-musculaire (sEMG) et métabolique (mNIRS) en contexte de course inclinée ? 
+		Qsec1
+			- La réduction des demandes cumulées (CNA) peremise par une force eccentrique plus grande, se verifie t elle par une meilleure efficacité du système oxidatif local ? 
+			Definition de l’efficience
+				- Selon alain belly, 1996, l’efficiency : est le ratio de l’energie mechanique produtie sur l’enrgie metabolique depensée
+				- 
+				- Selon daniel at al (2023/2026), l’efficiency ne peut plus etre étudiée qu’avec l’EMG, la NIRS doit surement etrre un outil complémentaire pertinent, en particulier en EXC
+				- 
+				- Taelman et al 2011 : forte corrélation entre le déclin EMG et le TOI (indice d’oxygenation tissulaire) lors de l’apparition de la fatigue
+				- 
+				- effiency in running : Barnes and Kilding (2015) : runners with good efficiency use less oxygen at same steady state speed. runnnig economy can vary as much as 30% among same v02 max runners. 
+				- 
+				- ![](.data/md-images/ba66fcd2-b571-4f39-834e-9e3e93939e9c.webp)
+				- 
+				Efficiency metabolique
+					- Better use of oxygen (increased energy production) relative to a given work output
+					- -> HR
+					- -> muscle contractile efficiency
+					- -> mitochondrial efficiency
+				Efficiency neuromusculaire
+					- The interaction between the neural
+					- and muscle systems (i.e. neuromuscular system) is funda-
+					- mental to all movement, and effectively translates cardio-
+					- respiratory capacity into efficient mechanics and therefore
+					- into performance. It is becoming more evident that
+					- aerobic factors are not the only variables that affect endur-
+					- ance performance [10]. In fact, Green and Patla [183]
+					- suggest that any failure of the contractile machinery could
+					- prevent full utilization of available oxygen, suggesting that
+					- in some cases, the ability to use available oxygen might
+					- not be the limiting factor in endurance performance.
+					- Essentially neuromuscular efficiency can be divided into
+					- two categories: 1) factors that improve the neural signaling
+					- and motor programming of the running motion and 2)
+					- those that improve the muscle force production itself.
+			Zoom sur les CNA (demande d’actviation cumulatives)
+	Variaition des caractéristiques physiologiques en fonction de la pente
+Qsec3
+	- l’ajout de contraintes exterieurs, comme la variation de l’allure modifie t elle la relation entre la force des flechisseurs et la dynmique d’oxygenation locale ? 
+	# Qprincipale
+	Quelles sont les contraintes qui permettent de faire varier ces marquerus
